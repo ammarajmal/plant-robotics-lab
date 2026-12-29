@@ -29,9 +29,9 @@ drift refusal, output placement and exit codes; manifest-driven playback.
 
 ## Source integrity (episode_00000, `leaf_removal_point_blue`)
 
-Inputs were selected only from `data_manifests/norman_leaf_removal_point_blue_episode_00000.json`
-after binding it to `configs/data/norman_catalog.yaml`. Encoded-file SHA-256 values equal
-those in the manifest and in NORMAN's own audit CSV (see PRL-004 report).
+Inputs were selected only from `data_manifests/fr3_leaf_removal_point_blue_episode_00000.json`
+after binding it to `configs/data/fr3_catalog.yaml`. Encoded-file SHA-256 values equal
+those in the manifest and in the host lab's own audit CSV (see PRL-004 report).
 
 ## Full sequential decode audit
 
@@ -47,7 +47,7 @@ All frames were 640x480 uint8 BGR. Episode digest (chain of the three stream dig
 `78202fee136c474a82c2b2e10f1b3e5a1f9dcd217d36cbadf406093f07948a68`. A second run
 produced identical deterministic fields (everything except `created_utc`,
 `elapsed_s`, `git.dirty`). Decoded counts now agree with container metadata and
-with NORMAN's own decoded count (526); PRL's own decode is the independent check.
+with the host lab's own decoded count (526); PRL's own decode is the independent check.
 
 Decoder-reported `CAP_PROP_POS_MSEC`: first 0.0 ms, last 17500.0 ms, constant step
 33.333 ms, no non-increasing steps, identical across cameras. This equals
@@ -69,19 +69,19 @@ Each tile is labelled with its camera and `source frame N`, plus `ALIGNMENT NOMI
 (checked by eye on the contact sheet). Re-rendering produced byte-identical MP4 and JPEG
 files under this environment.
 
-## NORMAN and data safety
+## The host lab and data safety
 
-NORMAN's full `git status --porcelain=v2 --branch -uall` output, `HEAD`
+The host lab's full `git status --porcelain=v2 --branch -uall` output, `HEAD`
 (`0c3f81a`, branch `dev-blue-tape-benchmarks`) and `git diff` hash were identical
-before and after (NORMAN was already dirty before this task). The three source
-files kept the same sizes, modification times and SHA-256. No file under NORMAN was
+before and after (the host lab was already dirty before this task). The three source
+files kept the same sizes, modification times and SHA-256. No file under the host lab was
 newer than the pre-run baseline. The recordings are user-writable (`rw-rw-r--`),
 so read-only handling rests on code discipline (risk R-006-3).
 
 ## Not established
 
 Camera exposure synchronization, frame-timestamp accuracy, calibration,
-cross-view identity, tracking, 3D geometry, licence/reuse permission for NORMAN
+cross-view identity, tracking, 3D geometry, licence/reuse permission for the host lab
 code, other episodes, and decoded-pixel equality in any other decoder
 environment.
 

@@ -8,11 +8,11 @@ data root.
 ## Use
 
 ```bash
-export PRL_DATA_ROOT=/path/to/norman/datasets      # or pass --data-root
-prl data resolve --catalog configs/data/norman_catalog.yaml \
+export PRL_DATA_ROOT=/path/to/host-lab-workspace/datasets      # or pass --data-root
+prl data resolve --catalog configs/data/fr3_catalog.yaml \
   --task-id leaf_removal_point_blue --episode-id episode_00000 \
-  --output data_manifests/norman_leaf_removal_point_blue_episode_00000.json
-prl data verify --manifest data_manifests/norman_leaf_removal_point_blue_episode_00000.json
+  --output data_manifests/fr3_leaf_removal_point_blue_episode_00000.json
+prl data verify --manifest data_manifests/fr3_leaf_removal_point_blue_episode_00000.json
 ```
 
 `verify` exits 0 when files match, 1 on drift (differences are printed), and 2
@@ -31,8 +31,8 @@ never "unchanged").
 ## Catalog binding and decode audit (PRL-006)
 
 ```bash
-prl data verify --manifest M --catalog configs/data/norman_catalog.yaml
-prl data audit  --manifest M --catalog configs/data/norman_catalog.yaml \
+prl data verify --manifest M --catalog configs/data/fr3_catalog.yaml
+prl data audit  --manifest M --catalog configs/data/fr3_catalog.yaml \
   --output artifacts/audit/<run>_decode_audit.json
 ```
 
@@ -81,5 +81,5 @@ prl data audit  --manifest M --catalog configs/data/norman_catalog.yaml \
   `verify`, because it varies with the environment, not the data.
 - A matching hash shows the bytes are unchanged, not that the recording is
   correct, synchronized, or calibrated.
-- Only the layout of one NORMAN dataset is catalogued. NORMAN's older audit
+- Only the layout of one the host lab dataset is catalogued. The host lab's older audit
   paths (`data/raw/blue_tape/...`) are a different layout and are not used.

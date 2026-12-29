@@ -27,4 +27,4 @@ pixel statistics rather than exact encoded pixel values.
 
 Not established by this change: hardware synchronization, exposure timestamps,
 cross-camera identity, calibration, 3D reconstruction, tracking success, or
-robot capability. No NORMAN files or datasets were modified or copied.
+robot capability. No the host lab files or datasets were modified or copied.

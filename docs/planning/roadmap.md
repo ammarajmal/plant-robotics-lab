@@ -3,7 +3,7 @@
 ## M0 — Repository foundation
 - [ ] Create separate Git repository and verify package installation
 - [ ] Run scaffold unit tests; record versions
-- [ ] Decide licenses and NORMAN source reuse permissions
+- [ ] Decide licenses and the host lab source reuse permissions
 - [ ] Establish data and model asset manifest (data: `episode_00000` only, PRL-004 merged; models: not started)
 
 ## M1 — Multi-camera input
