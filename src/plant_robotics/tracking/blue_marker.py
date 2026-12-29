@@ -1,7 +1,7 @@
 """Classical blue-marker baselines: B0 (HSV detection) and B1 (HSV + Kalman).
 
-A clean-room port for PRL-007 of the behaviour described in NORMAN's
-``norman_blue_tracker.py`` / ``track_video.py``; the OpenCV Kalman filter is
+A clean-room port for PRL-007 of the behaviour described in the host lab's
+``fr3_blue_tracker.py`` / ``track_video.py``; the OpenCV Kalman filter is
 kept so results are comparable. Image-plane only: no calibration, no
 synchronization and no 3D claim. A ``VISIBLE`` row means "a blue blob was
 associated", not that the physical target is verified.

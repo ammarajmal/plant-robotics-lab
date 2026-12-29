@@ -35,7 +35,7 @@ def _stream(camera: str = "left_arm", **overrides: object) -> StreamRecord:
 
 def _manifest(**overrides: object) -> SourceManifest:
     values: dict[str, object] = {
-        "dataset_id": "norman-internship-2026",
+        "dataset_id": "fr3-leaf-removal-2026",
         "task_id": "leaf_removal_point_blue",
         "episode_id": "episode_00000",
         "root_variable": "PRL_DATA_ROOT",

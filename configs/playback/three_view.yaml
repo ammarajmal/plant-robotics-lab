@@ -1,8 +1,8 @@
 # Template: the source paths below are placeholders (relative to this file) and do
-# not exist in the repository. Point them at local copies or read-only NORMAN
+# not exist in the repository. Point them at local copies or read-only the host lab
 # references before running; otherwise playback writes a failed manifest.
 schema_version: 1
-dataset_id: norman
+dataset_id: fr3
 episode_id: episode_00000
 run_id: prl003_episode00000
 output_dir: artifacts/playback/prl003_episode00000

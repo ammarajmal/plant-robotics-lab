@@ -18,7 +18,7 @@ uv run ruff check .
 uv run ruff format --check .
 uv run python -m compileall -q src tests
 uv run prl status
-uv run prl data resolve --catalog configs/data/norman_catalog.yaml --task-id T --episode-id E --output PATH   # needs PRL_DATA_ROOT or --data-root
+uv run prl data resolve --catalog configs/data/fr3_catalog.yaml --task-id T --episode-id E --output PATH   # needs PRL_DATA_ROOT or --data-root
 uv run prl data verify --manifest PATH     # exit 0 match, 1 drift, 2 error
 uv run prl playback three-view --config configs/playback/three_view.yaml [--output-dir DIR]
 UV_CACHE_DIR=/tmp/prl-uv-cache uv lock --check    # read-only-cache environments
@@ -58,7 +58,7 @@ Label every capability as exactly one of: proposed, implemented, tested, validat
 ## Agent safety policy
 
 - Run `git status` before making changes; do not clobber unrelated uncommitted work.
-- NORMAN (`/mnt/space/adev/projects/active/norman`) is a read-only external reference: never modify it, and do not copy proprietary or unlicensed code from it.
+- The host lab (`/path/to/host-lab-workspace`) is a read-only external reference: never modify it, and do not copy proprietary or unlicensed code from it.
 - Preserve raw data and historical evidence (existing reports, manifests, `docs/reports/`); do not delete, move, or overwrite them.
 - Do not push, force-push, reset --hard, rebase published history, or otherwise perform destructive Git operations without explicit authorization.
 - Never operate physical robot hardware (or write code paths that do so unattended) without explicit approval, supervision, and a physical stop procedure. Do not reinstall or alter GPU/ROS environments.

@@ -28,7 +28,7 @@ Do not install everything into one Python environment. Each row is a separate en
 | Environment | Purpose | Interpreter | Evidence on this workstation | Needed |
 |---|---|---|---|---|
 | PRL core (`.venv`, from `uv.lock`) | Ingestion, playback, manifests, CLI | CPython 3.12.13 (uv-managed) | tested: 126 tests, gate passes in CI and in a clean clone | now |
-| GPU perception | PyTorch, SAM 2.1, DINOv3 | to be decided at M3 | not installed; NORMAN holds the weights (see `data_sources.md`) | M3 |
+| GPU perception | PyTorch, SAM 2.1, DINOv3 | to be decided at M3 | not installed; the host lab holds the weights (see `data_sources.md`) | M3 |
 | Robot learning (`miniforge3/envs/lerobot`) | LeRobot, MuJoCo | CPython 3.12.14 | import-tested: torch 2.11.0+cu128 (CUDA available), lerobot 0.6.1, mujoco 3.8.1 | M5/M6 |
 | ROS 2 (`/opt/ros/lyrical`) | Robot middleware | system Python 3.14 | installed, not sourced or run | M5+ |
 | Simulation extras | Gazebo, MoveIt 2, Isaac Sim | n/a | Gazebo vendor packages present; MoveIt and Isaac not found | later |
@@ -70,7 +70,7 @@ Isaac Sim and MoveIt 2 are not installed and stay deferred until a milestone nam
 
 State on 2026-10-25: the `lerobot` conda env has torch 2.11.0+cu128, torchvision, lerobot 0.6.1, mujoco 3.8.1, gymnasium, scipy, pandas, scikit-image and OpenCV. It has no sam2, dinov3, open3d, scikit-learn or matplotlib. MoveIt is not installed. Nothing below has been run yet; each block is a plan to execute at the stated milestone, then record the versions here.
 
-Rules: one environment per row; create new ones under `/mnt/space/adev/envs/` (517 GB free; `/home` has 81 GB); never run `pip install -e` or build inside NORMAN, because that writes into a read-only reference; install upstream projects from a fresh clone at a pinned commit; no system `nvcc` or driver changes are needed for the PyTorch wheels.
+Rules: one environment per row; create new ones under `/mnt/space/adev/envs/` (517 GB free; `/home` has 81 GB); never run `pip install -e` or build inside the host lab, because that writes into a read-only reference; install upstream projects from a fresh clone at a pinned commit; no system `nvcc` or driver changes are needed for the PyTorch wheels.
 
 **Statistics and analysis (needed for PRL-007).** Add to the PRL core only what the code imports, as an optional extra so `uv.lock` records it:
 

@@ -1,10 +1,10 @@
 # Coding agent handoff — Foundation audit and Gate 1
 
 Repository: `/mnt/space/adev/projects/active/plant-robotics-lab`
-Reference only: `/mnt/space/adev/projects/active/norman`
+Reference only: `/path/to/host-lab-workspace`
 
 ## Goal
-Audit the new scaffold, confirm Git and package status, identify reusable deterministic video decoder in NORMAN, and propose minimal integration to PRL without changing NORMAN.
+Audit the new scaffold, confirm Git and package status, identify reusable deterministic video decoder in the host lab, and propose minimal integration to PRL without changing the host lab.
 
 ## Guardrails
 - Inspect and report before modifying anything.

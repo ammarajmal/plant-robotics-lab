@@ -13,7 +13,7 @@
 </div>
 
 <p align="center"><img src="docs/figures/fr3_rig.jpg" width="640" alt="Bimanual FR3 robot rig with RealSense cameras and strawberry plants"></p>
-<p align="center"><sub>Bimanual FR3 rig with a main RGB-D camera and wrist cameras (NORMAN, Daejeon).</sub></p>
+<p align="center"><sub>Bimanual FR3 rig with a main RGB-D camera and wrist cameras (the host lab, Daejeon).</sub></p>
 
 ## The problem
 
@@ -26,9 +26,9 @@ At the moment of the grasp the gripper hides the target from the main camera, fo
 <p align="center"><img src="docs/figures/system_design.png" width="860" alt="Input cameras and joint angles, SAM 2 video memory tracking, identity verifier, target track and safety rule"></p>
 <p align="center"><sub>The tracker proposes; the verifier decides. Calibration and robot kinematics tell the verifier where the gripper is and where the target must appear in each camera.</sub></p>
 
-## Results (internship research at NORMAN, Sep–Nov 2026)
+## Results (internship research at the host lab, Sep–Nov 2026)
 
-Measured on NORMAN's FR3 recordings, with ground truth taken from the grasp itself (no manual annotation):
+Measured on the host lab's FR3 recordings, with ground truth taken from the grasp itself (no manual annotation):
 
 | Result | Value |
 |---|---|
@@ -81,7 +81,7 @@ corrupt, or structurally incompatible streams and writes a provenance manifest.
 
 Read [docs/index.md](docs/index.md) and [docs/planning/roadmap.md](docs/planning/roadmap.md).
 
-The original NORMAN repository is an external reference; raw datasets and weights remain outside Git.
+The original host-lab repository is an external reference; raw datasets and weights remain outside Git.
 Python 3.12 is the preferred integration baseline. PRL's initial video layer
 uses NumPy and headless OpenCV only; it does not claim camera synchronization,
 target identity, tracking, or robot capability.

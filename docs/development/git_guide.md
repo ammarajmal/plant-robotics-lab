@@ -51,7 +51,7 @@ git remote add origin https://github.com/ammarajmal/plant-robotics-lab.git
 git push -u origin main feat/prl-006-real-data-playback
 ```
 
-- `--private` matters: history refers to NORMAN, whose licence is unverified (task PRL-005).
+- `--private` matters: history refers to the host lab, whose licence is unverified (task PRL-005).
 - `-u` links the local branch to the remote one, so later `git push` and `git pull` need no arguments.
 - Before the first push of any repository, scan for secrets (tracked `.env` files, tokens, keys). Anything pushed may be copied or cached even if you delete it later.
 - Verify: `git remote -v`, `git branch -vv`, `git ls-remote --heads origin`.
